@@ -3,6 +3,10 @@ Welcome to the lancer-mini-automations wiki!
 Lancer Mini Automations is a collection of automation's I've developed, modified, or collected over the course of our campaign.
 Huge thanks to the Lancer community over at PILOT.NET.
 
+# Notes on Requirements  
+Some automations rely on existing statuses in your Foundry. All the statuses that this module uses are included in the "lancer-mini-automations-statuses" compendium pack. Feel free to import these statuses, as they are setup with the correct IDs.
+I recommend using [Lancer-QoL](https://gitlab.com/csmcfarland/csm-lancer-qol), as that module allows you to make status by using items. With Lancer-QoL, you can directly import the compendium into your items and the statuses will show up in your status menu.
+
 # Features
 
 ## Invasion Automations
@@ -21,4 +25,5 @@ Both these automations, and the whisper, can be turned off in the settings by th
 Currently there is one system with automation. 
 
 ### Hurl Into the Duat  
-<b>Requires</b>
+<b>Note for GMs</b>: This automation requires a status with the id "duat_gate"  
+This automation
