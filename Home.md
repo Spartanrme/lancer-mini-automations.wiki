@@ -17,6 +17,13 @@ This module is used for various dice trackers.
 
 # Features
 
+## Round Start Roll
+![image](https://github.com/user-attachments/assets/15beb984-fd05-4f9d-a17b-4f6fdc2d1d61)
+Enable to roll a specified die size at the start of each combat round, with the result being printed to a chat message.
+Roll Name: The name that will appear as the title of the chat message.
+Die Size: The size of the die to roll.
+(WIP) Success range: The target number to consider the roll a success.
+
 ## Invasion Automations
 
 Currently there are two automations regarding invades. 
