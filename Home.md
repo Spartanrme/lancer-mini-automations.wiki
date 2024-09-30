@@ -27,7 +27,9 @@ Die Size: The size of the die to roll.
 ## Invasion Automations
 
 Currently there are two automations regarding invades. 
-1) Any tech attack that is tagged as an invade will inflict 2 heat on the target on a successful attack.
+1) Any tech attack that is tagged as an invade will inflict 2 heat on the target on a successful attack.  
+![image](https://github.com/user-attachments/assets/393e4a75-e3db-4ea6-a0be-fe0c67e41f61)  
+![image](https://github.com/user-attachments/assets/e2ed9552-ea18-42cd-b231-9d53e649e2f7)  
 2) Any basic tech attack will trigger a dialog on success. This dialog will prompt the user on if they want to apply the effects of "Fragment Signal" onto the target (2 heat, impaired, slowed). 
 
 In either case, the heat and statuses are then whispered to the GM.
