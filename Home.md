@@ -38,4 +38,8 @@ Currently there is one system with automation.
 This automation detects successful hits with the tech attack "Hurl Into the Duat". The automation performs the following actions:
 1) Each successful hit will progressively increase a status icon for the player's mech, corresponding to each gate (1 -> 2 -> 3 -> 4 -> 1...)
 2) Each successful hit will inflict the appropriate duat effect on the target (if applicable), and print a chat message with the effect.
-  1) a
+Here are the current automated effects for each gate:
+1st) 2 Heat
+2nd) 2 Heat + Slowed + Impaired
+3rd) None
+4th) Changes the target to be owned by the player (allowing them to "control" them). Removing control after turn end is plannned for a future update.
