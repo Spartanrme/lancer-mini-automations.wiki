@@ -72,3 +72,10 @@ Decrements the torrent die. When you decrement it below 1, outputs the Massive A
 
 ### Iconoclast 3 (Dice)  
 Opens a window that allows you to use Transmuting Spark or Memetic Spark. Using transmuting spark decrements the transcendence die unless in transcendence. Using either option gives you a target template to place (Line 3 for Transcendence, Blast 0 (trust me) for Memetic). Using memetic spark will automatically use transmuting spark afterwards to save you a click. Automatically applies damage and outputs the damage to chat for mechs targeted. Automatically increases the damage of Memetic spark depending how many undestroyed NHPs you have (it scans your mech for systems that have "NHP" in the name, I hope that works for future NHPs). Has an option for if the targets have energy resistance. Once you use either option while the die is at 1, gives your mech the transcendence status which upgrades Memetic Spark's damage.
+
+## Other Macros  
+### List NPC Reactions  
+![image](https://github.com/user-attachments/assets/27268875-387c-429f-915a-972b765de63a)  
+This macro examines each NPC and outputs each unique (no duplicates) reaction that includes the following keywords: "allied|ally|move"  
+Prints the name of the NPC and the effect of the reaction.
+If a player runs the macro, the macro looks to see if the name of the NPC matches a scanned NPC. This feature utilizes the "Scan (Journal)" macro that comes with the Lancer System. That macro makes a journal entry for each scanned NPC which is what this macro uses to tell if a NPC's reaction should be shown to a player.
