@@ -83,6 +83,7 @@ If a player runs the macro, the macro looks to see if the name of the NPC matche
 
 
 ### Apply Damage
+![image](https://github.com/user-attachments/assets/58db8a0d-bf8d-4a79-8315-c75d70ff0996)  
 This macro is a modified version that is found on the Discord, credit goes to them. The functionality is the same, automatically extracting damage from weapon attacks and displaying a prompt for each damage found. The following modifications to the macro are:  
 1) If no weapon attack is found, a dialog will still prompt
 2) The dialogs will appear in order, and will indicate to the user how many windows are open.
