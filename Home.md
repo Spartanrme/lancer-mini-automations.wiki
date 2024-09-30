@@ -19,4 +19,5 @@ Both these automations, and the whisper, can be turned off in the settings by th
 ## Specific Systems
 
 Currently there is one system with automation. 
-1) Hurl Into the Duat
+
+### Hurl Into the Duat. On a succesful 
