@@ -4,8 +4,16 @@ Lancer Mini Automations is a collection of automation's I've developed, modified
 Huge thanks to the Lancer community over at PILOT.NET.
 
 # Notes on Requirements  
+## Statuses
 Some automations rely on existing statuses in your Foundry. All the statuses that this module uses are included in the "lancer-mini-automations-statuses" compendium pack. Feel free to import these statuses, as they are setup with the correct IDs.
 I recommend using [Lancer-QoL](https://gitlab.com/csmcfarland/csm-lancer-qol), as that module allows you to make status by using items. With Lancer-QoL, you can directly import the compendium into your items and the statuses will show up in your status menu.
+## Modules
+### FXMaster, Sequencer, Token Magic
+These are used to provide the animation and effects for certain automations.
+### socketlib
+This assists with allowing the GM to perform certain actions when requested by player clients.
+### Status Icon Counters
+This module is used for various dice trackers.
 
 # Features
 
@@ -26,4 +34,5 @@ Currently there is one system with automation.
 
 ### Hurl Into the Duat  
 <b>Note for GMs</b>: This automation requires a status with the id "duat_gate"  
-This automation
+
+This automation detect successful hits with "Hurl Into the Duat". On each successive hit, the player mech will receive a status
