@@ -28,7 +28,7 @@ In either case, the heat and statuses are then whispered to the GM.
 Both these automations, and the whisper, can be turned off in the settings by the GM.
 
 
-## Specific Systems
+## Specific Systems Automations
 
 Currently there is one system with automation. 
 
@@ -41,5 +41,7 @@ This automation detects successful hits with the tech attack "Hurl Into the Duat
 Here are the current automated effects for each gate:  
 1st - 2 Heat  
 2nd - 2 Heat + Slowed + Impaired  
-3rd - None  
-4th - Changes the target to be owned by the player (allowing them to "control" them). Removing control after turn end is plannned for a future update.
+3rd - 2 Heat + Stunned  
+4th - 2 Heat + Changes the target to be owned by the player (allowing them to "control" them). Removing control after turn end is plannned for a future update.  
+
+## Dice Trackers
