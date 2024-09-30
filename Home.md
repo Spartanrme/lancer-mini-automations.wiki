@@ -35,4 +35,7 @@ Currently there is one system with automation.
 ### Hurl Into the Duat  
 <b>Note for GMs</b>: This automation requires a status with the id "duat_gate"  
 
-This automation detect successful hits with "Hurl Into the Duat". On each successive hit, the player mech will receive a status
+This automation detects successful hits with the tech attack "Hurl Into the Duat". The automation performs the following actions:
+1) Each successful hit will progressively increase a status icon for the player's mech, corresponding to each gate (1 -> 2 -> 3 -> 4 -> 1...)
+2) Each successful hit will inflict the appropriate duat effect on the target (if applicable), and print a chat message with the effect.
+a) a
