@@ -77,5 +77,14 @@ Opens a window that allows you to use Transmuting Spark or Memetic Spark. Using 
 ### List NPC Reactions  
 ![image](https://github.com/user-attachments/assets/27268875-387c-429f-915a-972b765de63a)  
 This macro examines each NPC and outputs each unique (no duplicates) reaction that includes the following keywords: "allied|ally|move"  
+Holding shift will remove the keywords, returning everything.  
 Prints the name of the NPC and the effect of the reaction.
 If a player runs the macro, the macro looks to see if the name of the NPC matches a scanned NPC. This feature utilizes the "Scan (Journal)" macro that comes with the Lancer System. That macro makes a journal entry for each scanned NPC which is what this macro uses to tell if a NPC's reaction should be shown to a player.
+
+
+### Apply Damage
+This macro is a modified version that is found on the Discord, credit goes to them. The functionality is the same, automatically extracting damage from weapon attacks and displaying a prompt for each damage found. The following modifications to the macro are:  
+1) If no weapon attack is found, a dialog will still prompt
+2) The dialogs will appear in order, and will indicate to the user how many windows are open.
+3) A reminder not to deduce armor is included in the dialogs
+4) If the macro is used on an NPC, damage-reducing reactions will be listed as helpful reminders.
