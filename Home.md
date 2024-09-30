@@ -58,17 +58,17 @@ These are a series of macros designed to help keep track of talents and systems 
 
 These macros will give you the appropriate status icon (if applicable) if your mech doesn't have it already. For example, running the Blademaster macro will give you a status icon to track your Blademaster dice.
 
-###Bend Probability  
+### Bend Probability  
 Rolls 2 d20s and outputs the Bend Probability effect to chat.
 
-###Blademaster (Dice)  
+### Blademaster (Dice)  
 Opens up a window that allows you increment the blademaster die (up to 3) & select which blademaster option you'd like to perform, decrements the die when you do, and outputs your selection to chat.
 
-###Loadout (Dice)  
+### Loadout (Dice)  
 Decrements the loadout die. When you decrement it below 1, outputs the loadout effect to chat and resets it to 6.
 
-###Stormbending (Dice)  
+### Stormbending (Dice)  
 Decrements the torrent die. When you decrement it below 1, outputs the Massive Attack effect to chat and resets it to 6. Automatically rolls for the Massive Attack damage and prints what your mech's save target is.
 
-###Iconoclast 3 (Dice)  
+### Iconoclast 3 (Dice)  
 Opens a window that allows you to use Transmuting Spark or Memetic Spark. Using transmuting spark decrements the transcendence die unless in transcendence. Using either option gives you a target template to place (Line 3 for Transcendence, Blast 0 (trust me) for Memetic). Using memetic spark will automatically use transmuting spark afterwards to save you a click. Automatically applies damage and outputs the damage to chat for mechs targeted. Automatically increases the damage of Memetic spark depending how many undestroyed NHPs you have (it scans your mech for systems that have "NHP" in the name, I hope that works for future NHPs). Has an option for if the targets have energy resistance. Once you use either option while the die is at 1, gives your mech the transcendence status which upgrades Memetic Spark's damage.
