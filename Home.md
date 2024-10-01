@@ -5,8 +5,8 @@ Huge thanks to the Lancer community over at PILOT.NET.
 
 # Notes on Requirements  
 ## Statuses
-Some automations rely on existing statuses in your Foundry. All the statuses that this module uses are included in the "lancer-mini-automations-statuses" compendium pack. Feel free to import these statuses, as they are setup with the correct IDs.
-I recommend using [Lancer-QoL](https://gitlab.com/csmcfarland/csm-lancer-qol), as that module allows you to make status by using items. With Lancer-QoL, you can directly import the compendium into your items and the statuses will show up in your status menu.
+Some automations rely on existing statuses in your Foundry. All the statuses that this module uses are included in the "lancer-mini-automations-statuses" compendium pack. Feel free to import these statuses, as they are setup with the correct IDs.  
+To make this easier, I recommend using [Lancer-QoL](https://gitlab.com/csmcfarland/csm-lancer-qol), as that module allows you to make status by using items. With Lancer-QoL, you can directly import the compendium into your items and the statuses will show up in your status menu.
 ## Modules
 ### FXMaster, Sequencer, Token Magic
 These are used to provide the animation and effects for certain automations.
@@ -19,10 +19,10 @@ This module is used for various dice trackers.
 
 ## Round Start Roll
 ![image](https://github.com/user-attachments/assets/15beb984-fd05-4f9d-a17b-4f6fdc2d1d61)  
-Enable to roll a specified die size at the start of each combat round, with the result being printed to a chat message.
-Roll Name: The name that will appear as the title of the chat message.
-Die Size: The size of the die to roll.
-(WIP) Success range: The target number to consider the roll a success.
+Enable to roll a specified die of any specified size at the start of each combat round, with the result being printed to a chat message.  
+Roll Name: The name that will appear as the title of the chat message.  
+Die Size: The size of the die to roll.  
+(WIP) Success range: The target number to consider the roll a success.  
 
 ## Invasion Automations
 
@@ -45,8 +45,9 @@ Currently there is one system with automation.
 <b>Note for GMs</b>: This automation requires a status with the id "duat_gate"  
 
 This automation detects successful hits with the tech attack "Hurl Into the Duat". The automation performs the following actions:
-1) Each successful hit will progressively increase a status icon for the player's mech, corresponding to each gate (1 -> 2 -> 3 -> 4 -> 1...)
-2) Each successful hit will inflict the appropriate duat effect on the target (if applicable), and print a chat message with the effect.
+1) Each successful hit will progressively increase a status icon for the player's mech, corresponding to each gate  
+(1 -> 2 -> 3 -> 4 -> 1...)  
+2) Each successful hit will inflict the appropriate duat effect on the target (if applicable), and print a chat message with the effect.  
 Here are the current automated effects for each gate:  
 1st - 2 Heat  
 2nd - 2 Heat + Slowed + Impaired  
@@ -73,7 +74,7 @@ Decrements the loadout die. When you decrement it below 1, outputs the loadout e
 Decrements the torrent die. When you decrement it below 1, outputs the Massive Attack effect to chat and resets it to 6. Automatically rolls for the Massive Attack damage and prints what your mech's save target is.
 
 ### Iconoclast 3 (Dice)  
-Opens a window that allows you to use Transmuting Spark or Memetic Spark. Using transmuting spark decrements the transcendence die unless in transcendence. Using either option gives you a target template to place (Line 3 for Transcendence, Blast 0 (trust me) for Memetic). Using memetic spark will automatically use transmuting spark afterwards to save you a click. Automatically applies damage and outputs the damage to chat for mechs targeted. Automatically increases the damage of Memetic spark depending how many undestroyed NHPs you have (it scans your mech for systems that have "NHP" in the name, I hope that works for future NHPs). Has an option for if the targets have energy resistance. Once you use either option while the die is at 1, gives your mech the transcendence status which upgrades Memetic Spark's damage.
+Opens a window that allows you to use Transmuting Spark or Memetic Spark. Using transmuting spark decrements the transcendence die unless in transcendence. Using either option gives you a target template to place (Line 3 for Transcendence, Blast 0 (for single target) for Memetic). Using memetic spark will automatically use transmuting spark afterwards to save you a click. Automatically applies damage and outputs the damage to chat for mechs targeted. Automatically increases the damage of Memetic spark depending how many undestroyed NHPs you have (it scans your mech for systems that have "NHP" in the name). Has an option for if the targets have energy resistance. Once you use either option while the die is at 1, gives your mech the transcendence status which upgrades Memetic Spark's damage.
 
 ## Other Macros  
 ### List NPC Reactions  
@@ -87,8 +88,9 @@ If a player runs the macro, the macro looks to see if the name of the NPC matche
 ### Apply Damage
 ![image](https://github.com/user-attachments/assets/58db8a0d-bf8d-4a79-8315-c75d70ff0996)  
 ![image](https://github.com/user-attachments/assets/703ac079-3dcd-4f6a-ad33-1c19a6af6d46)  
-This macro is a modified version that is found on the Discord, credit goes to them. The functionality is the same, automatically extracting damage from weapon attacks and displaying a prompt for each damage found. The following modifications to the macro are:  
+This macro is a modified version that is found on the Discord, credit goes to them. The functionality is the same, automatically extracting damage from weapon attacks and displaying a prompt for each damage found. The following modifications have been made to this community macro:  
 1) If no weapon attack is found, a dialog will still prompt
-2) The dialogs will appear in order, and will indicate to the user how many windows are open.
+2) The dialogs will appear in order they appear on the weapon card, and will indicate to the user how many windows are open.
 3) A reminder not to deduce armor is included in the dialogs
 4) If the macro is used on an NPC, damage-reducing reactions will be listed as helpful reminders.
+5) Self-heat will not open a window. This can be changed in the settings.
